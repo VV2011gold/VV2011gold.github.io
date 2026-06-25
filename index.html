@@ -1,0 +1,1918 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Complete 3-day travel itinerary for Shivamoga region including Jog Falls, Agumbe, Kundadri Hills, and more. Detailed guide with timings, costs, and transportation.">
+    <title>Shivamoga 3-Day Travel Itinerary | Complete Guide</title>
+    <style>
+        /* ===== CSS VARIABLES ===== */
+        :root {
+            --primary-color: #2d5016;
+            --secondary-color: #4a7c59;
+            --accent-color: #f4a261;
+            --light-green: #90be6d;
+            --sky-blue: #4a90e2;
+            --earth-brown: #8b7355;
+            --text-dark: #2c3e50;
+            --text-light: #ecf0f1;
+            --bg-light: #f8f9fa;
+            --bg-white: #ffffff;
+            --shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            --shadow-hover: 0 4px 20px rgba(0, 0, 0, 0.15);
+            --border-radius: 12px;
+            --transition: all 0.3s ease;
+        }
+
+        /* ===== RESET & BASE STYLES ===== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--text-dark);
+            background-color: var(--bg-light);
+        }
+
+        /* ===== NAVIGATION ===== */
+        .navbar {
+            position: sticky;
+            top: 0;
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            color: var(--text-light);
+            padding: 1rem 2rem;
+            box-shadow: var(--shadow);
+            z-index: 1000;
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .nav-brand {
+            font-size: 1.5rem;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 1.5rem;
+            flex-wrap: wrap;
+        }
+
+        .nav-menu a {
+            color: var(--text-light);
+            text-decoration: none;
+            padding: 0.5rem 1rem;
+            border-radius: 5px;
+            transition: var(--transition);
+        }
+
+        .nav-menu a:hover {
+            background-color: rgba(255, 255, 255, 0.2);
+        }
+
+        .menu-toggle {
+            display: none;
+            background: none;
+            border: none;
+            color: var(--text-light);
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+
+        /* ===== HERO SECTION ===== */
+        .hero {
+            background: linear-gradient(rgba(45, 80, 22, 0.7), rgba(74, 124, 89, 0.7)),
+                url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600"><rect fill="%234a7c59" width="1200" height="600"/><path fill="%232d5016" d="M0 400 Q300 350 600 400 T1200 400 V600 H0 Z"/></svg>');
+            background-size: cover;
+            background-position: center;
+            color: var(--text-light);
+            padding: 6rem 2rem;
+            text-align: center;
+        }
+
+        .hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+
+        .hero-subtitle {
+            font-size: 1.3rem;
+            margin-bottom: 2rem;
+            opacity: 0.95;
+        }
+
+        .hero-stats {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            flex-wrap: wrap;
+            margin-top: 2rem;
+        }
+
+        .stat-item {
+            background: rgba(255, 255, 255, 0.15);
+            padding: 1rem 2rem;
+            border-radius: var(--border-radius);
+            backdrop-filter: blur(10px);
+        }
+
+        .stat-number {
+            font-size: 2rem;
+            font-weight: bold;
+            display: block;
+        }
+
+        .stat-label {
+            font-size: 0.9rem;
+            opacity: 0.9;
+        }
+
+        /* ===== CONTAINER ===== */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        /* ===== SECTION STYLES ===== */
+        .section {
+            background: var(--bg-white);
+            margin: 2rem 0;
+            padding: 2rem;
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow);
+        }
+
+        .section-header {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+            padding-bottom: 1rem;
+            border-bottom: 3px solid var(--light-green);
+        }
+
+        .section-icon {
+            font-size: 2rem;
+        }
+
+        .section-title {
+            font-size: 2rem;
+            color: var(--primary-color);
+        }
+
+        /* ===== DAY CARDS ===== */
+        .day-card {
+            background: linear-gradient(135deg, var(--bg-white), var(--bg-light));
+            border-left: 5px solid var(--accent-color);
+            padding: 1.5rem;
+            margin: 1.5rem 0;
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+        }
+
+        .day-card:hover {
+            box-shadow: var(--shadow-hover);
+            transform: translateY(-2px);
+        }
+
+        .day-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            cursor: pointer;
+            user-select: none;
+        }
+
+        .day-title {
+            font-size: 1.8rem;
+            color: var(--primary-color);
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .toggle-icon {
+            font-size: 1.5rem;
+            transition: var(--transition);
+        }
+
+        .toggle-icon.active {
+            transform: rotate(180deg);
+        }
+
+        .day-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.5s ease;
+        }
+
+        .day-content.active {
+            max-height: 10000px;
+            margin-top: 1.5rem;
+        }
+
+        /* ===== TIMELINE ===== */
+        .timeline {
+            position: relative;
+            padding-left: 2rem;
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0;
+            bottom: 0;
+            width: 3px;
+            background: linear-gradient(to bottom, var(--light-green), var(--sky-blue));
+        }
+
+        .timeline-item {
+            position: relative;
+            margin-bottom: 2rem;
+            padding-left: 2rem;
+        }
+
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -2.5rem;
+            top: 0.5rem;
+            width: 1rem;
+            height: 1rem;
+            background: var(--accent-color);
+            border: 3px solid var(--bg-white);
+            border-radius: 50%;
+            box-shadow: 0 0 0 3px var(--light-green);
+        }
+
+        .timeline-time {
+            font-weight: bold;
+            color: var(--secondary-color);
+            font-size: 1.1rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .timeline-content {
+            background: var(--bg-light);
+            padding: 1rem;
+            border-radius: 8px;
+            border-left: 3px solid var(--light-green);
+        }
+
+        .timeline-title {
+            font-size: 1.2rem;
+            color: var(--primary-color);
+            margin-bottom: 0.5rem;
+        }
+
+        .timeline-details {
+            color: var(--text-dark);
+            line-height: 1.8;
+        }
+
+        /* ===== LOCATION CARDS ===== */
+        .location-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+            margin: 2rem 0;
+        }
+
+        .location-card {
+            background: var(--bg-white);
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+        }
+
+        .location-card:hover {
+            box-shadow: var(--shadow-hover);
+            transform: translateY(-5px);
+        }
+
+        .location-image {
+            width: 100%;
+            height: 200px;
+            background: linear-gradient(135deg, var(--secondary-color), var(--light-green));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 4rem;
+        }
+
+        .location-content {
+            padding: 1.5rem;
+        }
+
+        .location-name {
+            font-size: 1.5rem;
+            color: var(--primary-color);
+            margin-bottom: 0.5rem;
+        }
+
+        .location-description {
+            color: var(--text-dark);
+            margin-bottom: 1rem;
+        }
+
+        .location-info {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+
+        .info-item {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-size: 0.9rem;
+        }
+
+        .map-link {
+            display: inline-block;
+            margin-top: 1rem;
+            padding: 0.5rem 1rem;
+            background: var(--sky-blue);
+            color: var(--text-light);
+            text-decoration: none;
+            border-radius: 5px;
+            transition: var(--transition);
+        }
+
+        .map-link:hover {
+            background: var(--primary-color);
+        }
+
+        /* ===== BUDGET SECTION ===== */
+        .budget-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin: 2rem 0;
+        }
+
+        .budget-card {
+            background: linear-gradient(135deg, var(--bg-light), var(--bg-white));
+            padding: 1.5rem;
+            border-radius: var(--border-radius);
+            border-top: 4px solid var(--accent-color);
+            box-shadow: var(--shadow);
+        }
+
+        .budget-category {
+            font-size: 1.2rem;
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .budget-amount {
+            font-size: 2rem;
+            font-weight: bold;
+            color: var(--secondary-color);
+            margin-bottom: 0.5rem;
+        }
+
+        .budget-details {
+            font-size: 0.9rem;
+            color: var(--text-dark);
+            opacity: 0.8;
+        }
+
+        .budget-total {
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            color: var(--text-light);
+            padding: 2rem;
+            border-radius: var(--border-radius);
+            text-align: center;
+            margin-top: 2rem;
+        }
+
+        .budget-total-amount {
+            font-size: 3rem;
+            font-weight: bold;
+            margin: 1rem 0;
+        }
+
+        /* ===== ACCOMMODATION CARDS ===== */
+        .accommodation-list {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+            margin: 2rem 0;
+        }
+
+        .accommodation-card {
+            background: var(--bg-white);
+            padding: 1.5rem;
+            border-radius: var(--border-radius);
+            border-left: 5px solid var(--light-green);
+            box-shadow: var(--shadow);
+        }
+
+        .accommodation-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: start;
+            margin-bottom: 1rem;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .accommodation-name {
+            font-size: 1.4rem;
+            color: var(--primary-color);
+        }
+
+        .accommodation-price {
+            font-size: 1.3rem;
+            font-weight: bold;
+            color: var(--accent-color);
+        }
+
+        .accommodation-details {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+
+        .detail-item {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        /* ===== CHECKLIST ===== */
+        .checklist {
+            background: var(--bg-light);
+            padding: 1.5rem;
+            border-radius: var(--border-radius);
+            margin: 1rem 0;
+        }
+
+        .checklist-item {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            padding: 0.75rem;
+            margin: 0.5rem 0;
+            background: var(--bg-white);
+            border-radius: 8px;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .checklist-item:hover {
+            background: var(--light-green);
+            color: var(--text-light);
+        }
+
+        .checklist-item input[type="checkbox"] {
+            width: 1.2rem;
+            height: 1.2rem;
+            cursor: pointer;
+        }
+
+        .checklist-item.checked {
+            opacity: 0.6;
+            text-decoration: line-through;
+        }
+
+        /* ===== INFO BOXES ===== */
+        .info-box {
+            background: linear-gradient(135deg, #e3f2fd, #bbdefb);
+            border-left: 5px solid var(--sky-blue);
+            padding: 1.5rem;
+            border-radius: var(--border-radius);
+            margin: 1.5rem 0;
+        }
+
+        .warning-box {
+            background: linear-gradient(135deg, #fff3e0, #ffe0b2);
+            border-left: 5px solid var(--accent-color);
+            padding: 1.5rem;
+            border-radius: var(--border-radius);
+            margin: 1.5rem 0;
+        }
+
+        .success-box {
+            background: linear-gradient(135deg, #e8f5e9, #c8e6c9);
+            border-left: 5px solid var(--light-green);
+            padding: 1.5rem;
+            border-radius: var(--border-radius);
+            margin: 1.5rem 0;
+        }
+
+        /* ===== TRANSPORT TABLE ===== */
+        .transport-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 1.5rem 0;
+            background: var(--bg-white);
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            box-shadow: var(--shadow);
+        }
+
+        .transport-table th {
+            background: var(--primary-color);
+            color: var(--text-light);
+            padding: 1rem;
+            text-align: left;
+        }
+
+        .transport-table td {
+            padding: 1rem;
+            border-bottom: 1px solid var(--bg-light);
+        }
+
+        .transport-table tr:hover {
+            background: var(--bg-light);
+        }
+
+        /* ===== CONTACT SECTION ===== */
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin: 2rem 0;
+        }
+
+        .contact-card {
+            background: var(--bg-white);
+            padding: 1.5rem;
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow);
+            text-align: center;
+        }
+
+        .contact-icon {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .contact-title {
+            font-size: 1.2rem;
+            color: var(--primary-color);
+            margin-bottom: 0.5rem;
+        }
+
+        .contact-number {
+            font-size: 1.3rem;
+            font-weight: bold;
+            color: var(--secondary-color);
+        }
+
+        /* ===== SHARE BUTTONS ===== */
+        .share-section {
+            background: var(--bg-light);
+            padding: 2rem;
+            border-radius: var(--border-radius);
+            text-align: center;
+            margin: 2rem 0;
+        }
+
+        .share-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            flex-wrap: wrap;
+            margin-top: 1rem;
+        }
+
+        .share-btn {
+            padding: 0.75rem 1.5rem;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            transition: var(--transition);
+            text-decoration: none;
+            color: var(--text-light);
+        }
+
+        .share-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow);
+        }
+
+        .share-whatsapp {
+            background: #25D366;
+        }
+
+        .share-email {
+            background: #EA4335;
+        }
+
+        .share-print {
+            background: var(--text-dark);
+        }
+
+        .share-copy {
+            background: var(--sky-blue);
+        }
+
+        /* ===== FOOTER ===== */
+        .footer {
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            color: var(--text-light);
+            padding: 2rem;
+            text-align: center;
+            margin-top: 3rem;
+        }
+
+        /* ===== RESPONSIVE DESIGN ===== */
+        @media (max-width: 768px) {
+            html {
+                font-size: 14px;
+            }
+
+            .navbar {
+                padding: 1rem;
+            }
+
+            .nav-container {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .nav-menu {
+                display: none;
+                width: 100%;
+                flex-direction: column;
+                gap: 0.5rem;
+                margin-top: 1rem;
+            }
+
+            .nav-menu.active {
+                display: flex;
+            }
+
+            .menu-toggle {
+                display: block;
+                position: absolute;
+                right: 1rem;
+                top: 1rem;
+            }
+
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .hero-subtitle {
+                font-size: 1rem;
+            }
+
+            .hero-stats {
+                gap: 1rem;
+            }
+
+            .stat-item {
+                padding: 0.75rem 1.5rem;
+            }
+
+            .container {
+                padding: 1rem;
+            }
+
+            .section {
+                padding: 1.5rem;
+            }
+
+            .section-title {
+                font-size: 1.5rem;
+            }
+
+            .day-title {
+                font-size: 1.3rem;
+            }
+
+            .timeline {
+                padding-left: 1.5rem;
+            }
+
+            .timeline-item {
+                padding-left: 1.5rem;
+            }
+
+            .location-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .budget-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .transport-table {
+                font-size: 0.9rem;
+            }
+
+            .transport-table th,
+            .transport-table td {
+                padding: 0.5rem;
+            }
+        }
+
+        /* ===== PRINT STYLES ===== */
+        @media print {
+
+            .navbar,
+            .share-section,
+            .menu-toggle {
+                display: none;
+            }
+
+            .hero {
+                padding: 2rem;
+                background: var(--primary-color);
+            }
+
+            .section {
+                page-break-inside: avoid;
+                box-shadow: none;
+                border: 1px solid #ddd;
+            }
+
+            .day-content {
+                max-height: none !important;
+            }
+
+            body {
+                background: white;
+            }
+        }
+
+        /* ===== UTILITY CLASSES ===== */
+        .text-center {
+            text-align: center;
+        }
+
+        .mt-1 {
+            margin-top: 0.5rem;
+        }
+
+        .mt-2 {
+            margin-top: 1rem;
+        }
+
+        .mt-3 {
+            margin-top: 1.5rem;
+        }
+
+        .mb-1 {
+            margin-bottom: 0.5rem;
+        }
+
+        .mb-2 {
+            margin-bottom: 1rem;
+        }
+
+        .mb-3 {
+            margin-bottom: 1.5rem;
+        }
+
+        .badge {
+            display: inline-block;
+            padding: 0.25rem 0.75rem;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: bold;
+            margin: 0.25rem;
+        }
+
+        .badge-primary {
+            background: var(--primary-color);
+            color: var(--text-light);
+        }
+
+        .badge-secondary {
+            background: var(--secondary-color);
+            color: var(--text-light);
+        }
+
+        .badge-accent {
+            background: var(--accent-color);
+            color: var(--text-dark);
+        }
+
+        .badge-info {
+            background: var(--sky-blue);
+            color: var(--text-light);
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                🏔️ Shivamoga Adventure
+            </div>
+            <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#overview">Overview</a></li>
+                <li><a href="#day1">Day 1</a></li>
+                <li><a href="#day2">Day 2</a></li>
+                <li><a href="#day3">Day 3</a></li>
+                <li><a href="#locations">Locations</a></li>
+                <li><a href="#budget">Budget</a></li>
+                <li><a href="#alternatives">Alternatives</a></li>
+                <li><a href="#checklist">Checklist</a></li>
+                <li><a href="#contacts">Contacts</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>🌄 Shivamoga Region Adventure</h1>
+            <p class="hero-subtitle">3-Day Complete Travel Itinerary | Saturday to Monday</p>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <span class="stat-number">3</span>
+                    <span class="stat-label">Days</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">8+</span>
+                    <span class="stat-label">Attractions</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">₹8K-12K</span>
+                    <span class="stat-label">Budget (Couple)</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">100%</span>
+                    <span class="stat-label">Public Transport</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Container -->
+    <div class="container">
+        <!-- Overview Section -->
+        <section id="overview" class="section">
+            <div class="section-header">
+                <span class="section-icon">📋</span>
+                <h2 class="section-title">Trip Overview</h2>
+            </div>
+
+            <div class="info-box">
+                <h3>🎯 Trip Highlights</h3>
+                <ul>
+                    <li><strong>Start:</strong> Saturday 5:00 AM arrival at Talguppa (overnight bus from Bengaluru)</li>
+                    <li><strong>End:</strong> Monday 10:15 PM train departure from Shivamoga to Bengaluru</li>
+                    <li><strong>Focus:</strong> Waterfalls, scenic spots, trekking, wildlife</li>
+                    <li><strong>Accommodation:</strong> ₹1000-2000/night budget-friendly options</li>
+                    <li><strong>Transport:</strong> Government buses, auto-rickshaws, shared transport only</li>
+                </ul>
+            </div>
+
+            <div class="success-box">
+                <h3>✅ What's Covered</h3>
+                <div
+                    style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin-top: 1rem;">
+                    <div>✓ Jog Falls</div>
+                    <div>✓ Agumbe Rainforest</div>
+                    <div>✓ Kundadri Hills Trek</div>
+                    <div>✓ Tunga River</div>
+                    <div>✓ Sakrebailu Elephant Camp</div>
+                    <div>✓ Gajanur Dam</div>
+                    <div>✓ Mandagadde Bird Sanctuary</div>
+                    <div>✓ Local Culture & Food</div>
+                </div>
+            </div>
+
+            <div class="warning-box">
+                <h3>⚠️ Important Notes</h3>
+                <ul>
+                    <li>Book Agumbe accommodation 2-3 weeks in advance (limited options)</li>
+                    <li>Carry sufficient cash (₹5000-8000 per person) - ATMs limited in rural areas</li>
+                    <li>Verify bus timings at each bus stand - schedules may change</li>
+                    <li>Monsoon season (June-Sept): Leeches on treks, carry salt and full socks</li>
+                    <li>Mobile network patchy in Agumbe and Kundadri - download offline maps</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Day 1 -->
+        <section id="day1" class="section">
+            <div class="day-card">
+                <div class="day-header" onclick="toggleDay('day1-content')">
+                    <h2 class="day-title">
+                        <span>📅</span>
+                        <span>Day 1 - Saturday</span>
+                        <span class="badge badge-primary">Talguppa → Jog Falls → Agumbe</span>
+                    </h2>
+                    <span class="toggle-icon" id="day1-toggle">▼</span>
+                </div>
+                <div class="day-content active" id="day1-content">
+                    <div class="timeline">
+                        <!-- Morning -->
+                        <div class="timeline-item">
+                            <div class="timeline-time">⏰ 05:00 AM</div>
+                            <div class="timeline-content">
+                                <h3 class="timeline-title">🚌 Arrive at Talguppa Bus Stand</h3>
+                                <div class="timeline-details">
+                                    <p><strong>After overnight bus from Bengaluru</strong></p>
+                                    <ul>
+                                        <li>Freshen up at bus stand facilities (₹20-30)</li>
+                                        <li>Limited breakfast options - carry snacks or wait for Jog Falls</li>
+                                        <li>Store luggage if needed</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="timeline-item">
+                            <div class="timeline-time">⏰ 05:30 AM</div>
+                            <div class="timeline-content">
+                                <h3 class="timeline-title">🚗 Talguppa to Jog Falls (8 km)</h3>
+                                <div class="timeline-details">
+                                    <p><strong>Transport Options:</strong></p>
+                                    <ul>
+                                        <li><strong>Option 1:</strong> Auto-rickshaw (₹150-200, 15 mins) - Best at this
+                                            hour</li>
+                                        <li><strong>Option 2:</strong> Shared auto (₹30-40 per person, wait for
+                                            passengers)</li>
+                                        <li><strong>Option 3:</strong> Local bus (₹10-15, first bus ~6:30 AM)</li>
+                                    </ul>
+                                    <span class="badge badge-info">💡 Tip: Book auto previous night if possible</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="timeline-item">
+                            <div class="timeline-time">⏰ 06:00 AM - 10:00 AM</div>
+                            <div class="timeline-content">
+                                <h3 class="timeline-title">💦 Explore Jog Falls</h3>
+                                <div class="timeline-details">
+                                    <p><strong>India's 2nd Highest Waterfall (253m)</strong></p>
+                                    <ul>
+                                        <li><strong>Entry Fee:</strong> ₹25 per person</li>
+                                        <li><strong>Main Viewpoint:</strong> Raja, Rani, Roarer, Rocket falls</li>
+                                        <li><strong>Trek to Base:</strong> 1400+ steps (45-60 mins down, 90 mins up)
+                                        </li>
+                                        <li><strong>Best Photography:</strong> Sunrise 6:30-8:00 AM</li>
+                                        <li><strong>Breakfast:</strong> Small eateries near entrance (₹40-80)</li>
+                                    </ul>
+                                    <span class="badge badge-accent">📸 Don't Miss: Sunrise shots from main
+                                        viewpoint</span>
+                                    <br>
+                                    <span class="badge badge-primary">🥾 Wear comfortable trekking shoes</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Midday -->
+                        <div class="timeline-item">
+                            <div class="timeline-time">⏰ 10:30 AM</div>
+                            <div class="timeline-content">
+                                <h3 class="timeline-title">🚌 Return to Talguppa Bus Stand</h3>
+                                <div class="timeline-details">
+                                    <p>Walk back (8 km) or take auto (₹150-200)</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="timeline-item">
+                            <div class="timeline-time">⏰ 11:00 AM</div>
+                            <div class="timeline-content">
+                                <h3 class="timeline-title">🚌 Talguppa to Agumbe (55 km)</h3>
+                                <div class="timeline-details">
+                                    <p><strong>Bus Options:</strong></p>
+                                    <ul>
+                                        <li><strong>Option 1:</strong> Direct bus Talguppa-Agumbe (₹60-80, 2 hours)
+                                            <br>Timings: 11:30 AM, 2:30 PM (verify at bus stand)
+                                        </li>
+                                        <li><strong>Option 2:</strong> Talguppa → Sagar (₹30-40, 1 hour) → Sagar →
+                                            Agumbe (₹40-50, 1.5 hours)
+                                            <br>More frequent buses via Sagar
+                                        </li>
+                                        <li><strong>Backup:</strong> Private taxi (₹1500-2000)</li>
+                                    </ul>
+                                    <span class="badge badge-info">🎫 Buy tickets at counter - no advance booking</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="timeline-item">
+                            <div class="timeline-time">⏰ 01:00 PM</div>
+                            <div class="timeline-content">
+                                <h3 class="timeline-title">🍽️ Arrive Agumbe & Lunch</h3>
+                                <div class="timeline-details">
+                                    <p><strong>Lunch Options:</strong></p>
+                                    <ul>
+                                        <li>Malnad Cafe near bus stand (₹80-150 per person)</li>
+                                        <li>MTRE Guest House restaurant (₹100-200)</li>
+                                        <li>Local meals (₹60-100)</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Afternoon/Evening -->
+                        <div class="timeline-item">
+                            <div class="timeline-time">⏰ 02:00 PM - 06:30 PM</div>
+                            <div class="timeline-content">
+                                <h3 class="timeline-title">🌳 Agumbe Exploration</h3>
+                                <div class="timeline-details">
+                                    <p><strong>Check-in to accommodation first, then explore:</strong></p>
+
+                                    <h4 style="margin-top: 1rem;">1. Sunset Point (2-3 PM visit, return for sunset)</h4>
+                                    <ul>
+                                        <li>1 km from bus stand</li>
+                                        <li>Free entry</li>
+                                        <li>Best sunset views in Karnataka (5:30-6:30 PM)</li>
+                                    </ul>
+
+                                    <h4 style="margin-top: 1rem;">2. Agumbe Rainforest Research Station (2:30-4:00 PM)
+                                    </h4>
+                                    <ul>
+                                        <li>500m from bus stand</li>
+                                        <li>Entry: ₹20-50</li>
+                                        <li>King Cobra research center</li>
+                                        <li>Guided tours available</li>
+                                    </ul>
+
+                                    <h4 style="margin-top: 1rem;">3. Optional: Barkana Falls Viewpoint</h4>
+                                    <ul>
+                                        <li>10 km from Agumbe (skip if tired)</li>
+                                        <li>Auto: ₹300-400 round trip</li>
+                                        <li>India's 10th highest waterfall</li>
+                                    </ul>
+
+                                    <span class="badge badge-accent">🌅 Priority: Return to Sunset Point by 5:30
+                                        PM</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="timeline-item">
+                            <div class="timeline-time">⏰ 07:30 PM</div>
+                            <div class="timeline-content">
+                                <h3 class="timeline-title">🍽️ Dinner & Rest</h3>
+                                <div class="timeline-details">
+                                    <p>Dinner at hotel or local eatery (₹150-250)</p>
+                                    <p><strong>Try Malnad Cuisine:</strong> Akki Roti, Neer Dosa, Bamboo shoot curry</p>
+                                    <p><strong>Overnight:</strong> Agumbe accommodation</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Day 2 -->
+        <section id="day2" class="section">
+            <div class="day-card">
+                <div class="day-header" onclick="toggleDay('day2-content')">
+                    <h2 class="day-title">
+                        <span>📅</span>
+                        <span>Day 2 - Sunday</span>
+                        <span class="badge badge-secondary">Kundadri Trek → Shivamoga</span>
+                    </h2>
+                    <span class="toggle-icon" id="day2-toggle">▼</span>
+                </div>
+                <div class="day-content active" id="day2-content">
+                    <div class="timeline">
+                        <!-- Early Morning -->
+                        <div class="timeline-item">
+                            <div class="timeline-time">⏰ 05:00 AM</div>
+                            <div class="timeline-content">
+                                <h3 class="timeline-title">🌄 Wake Up & Early Breakfast</h3>
+                                <div class="timeline-details">
+                                    <p>Most homestays provide early breakfast on request</p>
+                                    <p><strong>Pack for Trek:</strong> Water (2L), snacks, torch, raincoat, salt (for
+                                        leeches)</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="timeline-item">
+                            <div class="timeline-time">⏰ 05:30 AM</div>
+                            <div class="timeline-content">
+                                <h3 class="timeline-title">🚗 Agumbe to Kundadri Hills Base (15 km)</h3>
+                                <div class="timeline-details">
+                                    <p><strong>Transport (Pre-arrange previous night):</strong></p>
+                                    <ul>
+                                        <li><strong>Option 1:</strong> Auto/Taxi (₹400-600 one-way, ₹800-1000 round trip
+                                            with wait)</li>
+                                        <li><strong>Option 2:</strong> Shared jeep (₹100-150 per person)</li>
+                                        <li><strong>Note:</strong> No public buses to Kundadri base at this hour</li>
+                                    </ul>
+                                    <span class="badge badge-info">📞 Arrange transport with hotel/homestay staff</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="timeline-item">
+                            <div class="timeline-time">⏰ 06:00 AM - 09:30 AM</div>
+                            <div class="timeline-content">
+                                <h3 class="timeline-title">⛰️ Kundadri Hills Trek</h3>
+                                <div class="timeline-details">
+                                    <p><strong>Trek Details:</strong></p>
+                                    <ul>
+                                        <li><strong>Distance:</strong> 3 km uphill from base</li>
+                                        <li><strong>Duration:</strong> 1.5-2 hours ascent, 1-1.5 hours descent</li>
+                                        <li><strong>Difficulty:</strong> Moderate (steep sections)</li>
+                                        <li><strong>Altitude:</strong> 3200 feet</li>
+                                        <li><strong>Entry:</strong> Free</li>
+                                    </ul>
+
+                                    <h4 style="margin-top: 1rem;">At Summit:</h4>
+                                    <ul>
+                                        <li>Ancient Jain temple (Kundadri Betta)</li>
+                                        <li>360° panoramic views of Western Ghats</li>
+                                        <li>Sunrise photography (6:30-7:00 AM)</li>
+                                        <li>Meditation spot</li>
+                                    </ul>
+
+                                    <span class="badge badge-accent">📸 Best Photo Spot: Summit temple with mountain
+                                        backdrop</span>
+                                    <br>
+                                    <span class="badge badge-primary">⚠️ Monsoon: Leeches present, wear full
+                                        socks</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="timeline-item">
+                            <div class="timeline-time">⏰ 10:00 AM</div>
+                            <div class="timeline-content">
+                                <h3 class="timeline-title">🚗 Return to Agumbe</h3>
+                                <div class="timeline-details">
+                                    <p>Pre-arranged transport picks up from base</p>
+                                    <p>Collect luggage from accommodation</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Midday -->
+                        <div class="timeline-item">
+                            <div class="timeline-time">⏰ 11:30 AM</div>
+                            <div class="timeline-content">
+                                <h3 class="timeline-title">🚌 Agumbe to Shivamoga (95 km)</h3>
+                                <div class="timeline-details">
+                                    <p><strong>Bus Options:</strong></p>
+                                    <ul>
+                                        <li><strong>Option 1:</strong> Direct bus Agumbe-Shivamoga (₹80-120, 3-3.5
+                                            hours)
+                                            <br>Timings: 12:00 PM, 3:00 PM (verify at bus stand)
+                                        </li>
+                                        <li><strong>Option 2:</strong> Agumbe → Thirthahalli (₹40-60, 1.5 hours) →
+                                            Thirthahalli → Shivamoga (₹40-60, 1.5 hours)
+                                            <br>More frequent buses, Thirthahalli is major hub
+                                        </li>
+                                        <li><strong>Backup:</strong> Private taxi (₹2000-2500)</li>
+                                    </ul>
+                                    <p><strong>Packed lunch:</strong> Collect from homestay if provided</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="timeline-item">
+                            <div class="timeline-time">⏰ 03:00 PM</div>
+                            <div class="timeline-content">
+                                <h3 class="timeline-title">🏙️ Arrive Shivamoga City</h3>
+                                <div class="timeline-details">
+                                    <p><strong>Lunch Options:</strong></p>
+                                    <ul>
+                                        <li>Meenakshi Bhavan (near bus stand, ₹100-150)</li>
+                                        <li>Udupi restaurants (₹80-120)</li>
+                                        <li>Kamat Hotel (₹120-180)</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Afternoon/Evening -->
+                        <div class="timeline-item">
+                            <div class="timeline-time">⏰ 04:00 PM</div>
+                            <div class="timeline-content">
+                                <h3 class="timeline-title">🏨 Check-in to Shivamoga Accommodation</h3>
+                                <div class="timeline-details">
+                                    <p>Drop bags, freshen up</p>
+                                    <p><strong>Recommended:</strong> Hotels near bus stand or railway station</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="timeline-time">⏰ 04:30-07:30 PM</div>
+                        <div class="timeline-content">
+                            <h3 class="timeline-title">🌊 Evening Sightseeing</h3>
+                            <div class="timeline-details">
+                                <p><strong>Tunga River Ghats</strong> (3 km, auto ₹50-80) - Peaceful riverside</p>
+                                <p><strong>Gajanur Dam</strong> (12 km, auto ₹200-300 RT) - Sunset views</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-time">⏰ 08:00 PM</div>
+                        <div class="timeline-content">
+                            <h3 class="timeline-title">🍽️ Dinner</h3>
+                            <div class="timeline-details">
+                                <p>Meenakshi Bhavan, Udupi Sri Krishna Bhavan (₹150-300)</p>
+                                <p><strong>Overnight:</strong> Shivamoga hotel</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+    </div>
+    </section>
+
+    <section id="day3" class="section">
+        <div class="day-card">
+            <div class="day-header" onclick="toggleDay('day3')">
+                <h2 class="day-title">
+                    <span>📅 Day 3 - Monday</span>
+                    <span class="badge badge-accent">Sakrebailu → Train Departure</span>
+                </h2>
+                <span class="toggle-icon" id="day3-toggle">▼</span>
+            </div>
+            <div class="day-content active" id="day3-content">
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-time">⏰ 06:30 AM</div>
+                        <div class="timeline-content">
+                            <h3 class="timeline-title">🏨 Checkout & Store Luggage</h3>
+                            <div class="timeline-details">
+                                <p>Most hotels allow luggage storage until evening</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-time">⏰ 07:00-11:00 AM</div>
+                        <div class="timeline-content">
+                            <h3 class="timeline-title">🐘 Sakrebailu Elephant Camp</h3>
+                            <div class="timeline-details">
+                                <p><strong>Distance:</strong> 14 km | <strong>Auto:</strong> ₹250-350 RT (3-4 hr rental)
+                                </p>
+                                <p><strong>Entry:</strong> ₹20-30 | <strong>Elephant bathing:</strong> 8-9 AM (best
+                                    time)</p>
+                                <p><strong>Activities:</strong> Feeding elephants ₹50-100, photography</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-time">⏰ 12:00 PM</div>
+                        <div class="timeline-content">
+                            <h3 class="timeline-title">🍽️ Lunch & Rest</h3>
+                            <div class="timeline-details">
+                                <p>Restaurants near railway station: Meenakshi Bhavan, Kamat Hotel</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-time">⏰ 01:00-05:00 PM</div>
+                        <div class="timeline-content">
+                            <h3 class="timeline-title">🛍️ Free Time</h3>
+                            <div class="timeline-details">
+                                <p>Options: Rest at hotel, local markets, Tunga River walk, shopping (Malnad coffee,
+                                    spices)</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-time">⏰ 06:30 PM</div>
+                        <div class="timeline-content">
+                            <h3 class="timeline-title">🚂 Reach Railway Station</h3>
+                            <div class="timeline-details">
+                                <p>Collect luggage, reach station 1 hour before departure</p>
+                                <p>Auto from city: ₹50-80 (10 mins)</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-time">⏰ 10:15 PM</div>
+                        <div class="timeline-content">
+                            <h3 class="timeline-title">🚂 Train to Bengaluru</h3>
+                            <div class="timeline-details">
+                                <p><strong>Train 16595 Karwar Express</strong></p>
+                                <p>Arrival Bengaluru: 6:30 AM next day</p>
+                                <p><strong>Fare:</strong> ₹200-300 (Sleeper), ₹500-700 (3AC)</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="locations" class="section">
+        <div class="section-header">
+            <span class="section-icon">📍</span>
+            <h2 class="section-title">Key Locations</h2>
+        </div>
+        <div class="location-grid">
+            <div class="location-card">
+                <div class="location-image">💦</div>
+                <div class="location-content">
+                    <h3 class="location-name">Jog Falls</h3>
+                    <p>India's 2nd highest waterfall (253m). Four cascades: Raja, Rani, Roarer, Rocket.</p>
+                    <p><strong>Entry:</strong> ₹25 | <strong>Best time:</strong> Monsoon (June-Sept)</p>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Jog+Falls+Karnataka" target="_blank"
+                        class="map-link">📍 View on Map</a>
+                </div>
+            </div>
+            <div class="location-card">
+                <div class="location-image">🌳</div>
+                <div class="location-content">
+                    <h3 class="location-name">Agumbe</h3>
+                    <p>Cherrapunji of South India. Rainforest research station, sunset point, King Cobra habitat.</p>
+                    <p><strong>Famous for:</strong> Sunset views, biodiversity</p>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Agumbe+Karnataka" target="_blank"
+                        class="map-link">📍 View on Map</a>
+                </div>
+            </div>
+            <div class="location-card">
+                <div class="location-image">⛰️</div>
+                <div class="location-content">
+                    <h3 class="location-name">Kundadri Hills</h3>
+                    <p>Ancient Jain temple at 3200 ft. 360° Western Ghats views. Moderate 3 km trek.</p>
+                    <p><strong>Best time:</strong> Sunrise | <strong>Entry:</strong> Free</p>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Kundadri+Hills+Karnataka" target="_blank"
+                        class="map-link">📍 View on Map</a>
+                </div>
+            </div>
+            <div class="location-card">
+                <div class="location-image">🐘</div>
+                <div class="location-content">
+                    <h3 class="location-name">Sakrebailu Elephant Camp</h3>
+                    <p>Forest department camp. Watch elephants bathing, feeding sessions, photography.</p>
+                    <p><strong>Entry:</strong> ₹20-30 | <strong>Best time:</strong> 8-9 AM</p>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Sakrebailu+Elephant+Camp+Shivamoga"
+                        target="_blank" class="map-link">📍 View on Map</a>
+                </div>
+            </div>
+            <div class="location-card">
+                <div class="location-image">🌊</div>
+                <div class="location-content">
+                    <h3 class="location-name">Gajanur Dam</h3>
+                    <p>Scenic reservoir on Tunga River. Peaceful evening spot with sunset views.</p>
+                    <p><strong>Distance:</strong> 12 km from Shivamoga | <strong>Entry:</strong> Free</p>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Gajanur+Dam+Shivamoga" target="_blank"
+                        class="map-link">📍 View on Map</a>
+                </div>
+            </div>
+            <div class="location-card">
+                <div class="location-image">🏞️</div>
+                <div class="location-content">
+                    <h3 class="location-name">Tunga River</h3>
+                    <p>Sacred river flowing through Shivamoga. Peaceful ghats at Kuvempu Park area.</p>
+                    <p><strong>Activities:</strong> Evening walks, photography</p>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Tunga+River+Shivamoga" target="_blank"
+                        class="map-link">📍 View on Map</a>
+                </div>
+                <div class="location-card" style="border: 3px solid var(--accent); position: relative;">
+                    <div
+                        style="position: absolute; top: 10px; right: 10px; background: var(--accent); color: var(--text-dark); padding: 0.25rem 0.75rem; border-radius: 20px; font-size: 0.85rem; font-weight: bold;">
+                        Alternative</div>
+                    <div class="location-image">🏔️</div>
+                    <div class="location-content">
+                        <h3 class="location-name">Kodachadri Peak</h3>
+                        <p>Famous trekking destination at 1,343m. Stunning sunrise views, Mookambika temple at base.</p>
+                        <p><strong>Trek:</strong> 14 km, 6-8 hours | <strong>Difficulty:</strong> Strenuous</p>
+                        <div class="warning-box" style="margin-top: 1rem; padding: 0.75rem; font-size: 0.9rem;">
+                            <strong>⚠️ Note:</strong> 70 km from Agumbe. Requires private vehicle (₹2500-3500). Not
+                            feasible with public transport in 3-day itinerary. Best as 4-day trip or for those with own
+                            vehicle.
+                        </div>
+                        <a href="https://www.google.com/maps/search/?api=1&query=Kodachadri+Peak+Karnataka"
+                            target="_blank" class="map-link">📍 View on Map</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="budget" class="section">
+        <div class="section-header">
+            <span class="section-icon">💰</span>
+            <h2 class="section-title">Budget Breakdown</h2>
+        </div>
+        <div class="budget-grid">
+            <div class="budget-card">
+                <div class="budget-category">🚌 Transportation</div>
+                <div class="budget-amount">₹1,740-2,850</div>
+                <div class="budget-details">Per person (all buses, autos, train)</div>
+            </div>
+            <div class="budget-card">
+                <div class="budget-category">🏨 Accommodation</div>
+                <div class="budget-amount">₹2,200-3,800</div>
+                <div class="budget-details">Per couple (2 nights)</div>
+            </div>
+            <div class="budget-card">
+                <div class="budget-category">🍽️ Food</div>
+                <div class="budget-amount">₹980-1,550</div>
+                <div class="budget-details">Per person (3 days)</div>
+            </div>
+            <div class="budget-card">
+                <div class="budget-category">🎫 Activities</div>
+                <div class="budget-amount">₹225-475</div>
+                <div class="budget-details">Per person (entry fees)</div>
+            </div>
+        </div>
+        <div class="budget-total">
+            <h3>Total Budget (Per Couple)</h3>
+            <div class="budget-total-amount">₹7,890 - ₹11,750</div>
+            <p>Includes buffer for contingencies</p>
+        </div>
+    </section>
+
+    <section id="checklist" class="section">
+        <div class="section-header">
+            <span class="section-icon">✅</span>
+            <h2 class="section-title">Travel Checklist</h2>
+        </div>
+        <div style="background: var(--bg-light); padding: 1.5rem; border-radius: var(--radius);">
+            <h3 style="color: var(--primary); margin-bottom: 1rem;">📋 Before You Leave</h3>
+            <div class="checklist-item" onclick="toggleCheck(this)">
+                <input type="checkbox" onclick="event.stopPropagation()">
+                <span>Book Agumbe accommodation (2-3 weeks advance)</span>
+            </div>
+            <div class="checklist-item" onclick="toggleCheck(this)">
+                <input type="checkbox" onclick="event.stopPropagation()">
+                <span>Book Shivamoga accommodation</span>
+            </div>
+            <div class="checklist-item" onclick="toggleCheck(this)">
+                <input type="checkbox" onclick="event.stopPropagation()">
+                <span>Book train tickets (Shivamoga-Bengaluru)</span>
+            </div>
+            <div class="checklist-item" onclick="toggleCheck(this)">
+                <input type="checkbox" onclick="event.stopPropagation()">
+                <span>Download offline Google Maps</span>
+            </div>
+            <div class="checklist-item" onclick="toggleCheck(this)">
+                <input type="checkbox" onclick="event.stopPropagation()">
+                <span>Withdraw cash (₹5000-8000 per person)</span>
+            </div>
+
+            <h3 style="color: var(--primary); margin: 2rem 0 1rem;">🎒 Packing List</h3>
+            <div class="checklist-item" onclick="toggleCheck(this)">
+                <input type="checkbox" onclick="event.stopPropagation()">
+                <span>Valid ID proofs (Aadhaar, Driving License)</span>
+            </div>
+            <div class="checklist-item" onclick="toggleCheck(this)">
+                <input type="checkbox" onclick="event.stopPropagation()">
+                <span>Comfortable trekking shoes</span>
+            </div>
+            <div class="checklist-item" onclick="toggleCheck(this)">
+                <input type="checkbox" onclick="event.stopPropagation()">
+                <span>Water bottles (2L capacity)</span>
+            </div>
+            <div class="checklist-item" onclick="toggleCheck(this)">
+                <input type="checkbox" onclick="event.stopPropagation()">
+                <span>Torch/flashlight</span>
+            </div>
+            <div class="checklist-item" onclick="toggleCheck(this)">
+                <input type="checkbox" onclick="event.stopPropagation()">
+                <span>Rain gear (jacket, umbrella)</span>
+            </div>
+            <div class="checklist-item" onclick="toggleCheck(this)">
+                <input type="checkbox" onclick="event.stopPropagation()">
+                <span>Extra socks (for leeches)</span>
+            </div>
+            <div class="checklist-item" onclick="toggleCheck(this)">
+                <input type="checkbox" onclick="event.stopPropagation()">
+                <span>Salt (for leeches in monsoon)</span>
+            </div>
+            <div class="checklist-item" onclick="toggleCheck(this)">
+                <input type="checkbox" onclick="event.stopPropagation()">
+                <span>Sunscreen (SPF 30+)</span>
+            </div>
+            <div class="checklist-item" onclick="toggleCheck(this)">
+                <input type="checkbox" onclick="event.stopPropagation()">
+                <span>First aid kit & medications</span>
+            </div>
+            <div class="checklist-item" onclick="toggleCheck(this)">
+                <input type="checkbox" onclick="event.stopPropagation()">
+                <span>Power bank & charging cables</span>
+            </div>
+            <div class="checklist-item" onclick="toggleCheck(this)">
+                <input type="checkbox" onclick="event.stopPropagation()">
+                <span>Snacks for journey</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="alternatives" class="section">
+        <div class="section-header">
+            <span class="section-icon">🔄</span>
+            <h2 class="section-title">Alternative Options</h2>
+        </div>
+
+        <h3 style="color: var(--primary); margin-bottom: 1.5rem;">⛰️ Kundadri vs Kodachadri: Which Trek to Choose?</h3>
+
+        <div
+            style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; margin-bottom: 2rem;">
+            <div
+                style="background: linear-gradient(135deg, #e8f5e9, #c8e6c9); padding: 2rem; border-radius: var(--radius); border: 3px solid var(--light-green);">
+                <h3
+                    style="color: var(--primary); margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem;">
+                    <span style="font-size: 2rem;">⛰️</span>
+                    <span>Kundadri Hills</span>
+                    <span class="badge badge-primary">Recommended</span>
+                </h3>
+
+                <div style="margin: 1rem 0;">
+                    <h4 style="color: var(--secondary); margin-bottom: 0.5rem;">✅ Pros</h4>
+                    <ul style="margin-left: 1.5rem;">
+                        <li><strong>Easy to reach:</strong> 15 km from Agumbe</li>
+                        <li><strong>Public transport friendly:</strong> Auto available (₹800-1000)</li>
+                        <li><strong>Moderate trek:</strong> 3 km, 1.5-2 hours</li>
+                        <li><strong>Fits 3-day schedule:</strong> Morning trek, afternoon travel</li>
+                        <li><strong>Ancient temple:</strong> Jain heritage site</li>
+                        <li><strong>360° views:</strong> Western Ghats panorama</li>
+                    </ul>
+                </div>
+
+                <div style="margin: 1rem 0;">
+                    <h4 style="color: var(--secondary); margin-bottom: 0.5rem;">📊 Details</h4>
+                    <ul style="list-style: none; padding: 0;">
+                        <li>🏔️ <strong>Altitude:</strong> 3,200 ft (975m)</li>
+                        <li>🚶 <strong>Trek:</strong> 3 km uphill</li>
+                        <li>⏱️ <strong>Time:</strong> 3-4 hours total</li>
+                        <li>💪 <strong>Difficulty:</strong> Moderate</li>
+                        <li>💰 <strong>Cost:</strong> ₹800-1000 (transport)</li>
+                        <li>🎫 <strong>Entry:</strong> Free</li>
+                    </ul>
+                </div>
+
+                <div class="success-box" style="margin-top: 1rem;">
+                    <strong>✅ Best for:</strong> Couples using public transport, moderate fitness level, 3-day itinerary
+                </div>
+            </div>
+
+            <div
+                style="background: linear-gradient(135deg, #fff3e0, #ffe0b2); padding: 2rem; border-radius: var(--radius); border: 3px solid var(--accent);">
+                <h3
+                    style="color: var(--primary); margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem;">
+                    <span style="font-size: 2rem;">🏔️</span>
+                    <span>Kodachadri Peak</span>
+                    <span class="badge badge-accent">Alternative</span>
+                </h3>
+
+                <div style="margin: 1rem 0;">
+                    <h4 style="color: var(--secondary); margin-bottom: 0.5rem;">✅ Pros</h4>
+                    <ul style="margin-left: 1.5rem;">
+                        <li><strong>Higher altitude:</strong> 1,343m (more spectacular)</li>
+                        <li><strong>Famous peak:</strong> Popular trekking destination</li>
+                        <li><strong>Mookambika temple:</strong> At base</li>
+                        <li><strong>Stunning sunrise:</strong> Worth the effort</li>
+                        <li><strong>Challenging trek:</strong> For adventure seekers</li>
+                    </ul>
+                </div>
+
+                <div style="margin: 1rem 0;">
+                    <h4 style="color: var(--secondary); margin-bottom: 0.5rem;">❌ Cons</h4>
+                    <ul style="margin-left: 1.5rem;">
+                        <li><strong>Far from Agumbe:</strong> 70 km (2 hours drive)</li>
+                        <li><strong>No public transport:</strong> Private vehicle needed</li>
+                        <li><strong>Expensive:</strong> ₹2500-3500 for transport</li>
+                        <li><strong>Long trek:</strong> 14 km, 6-8 hours</li>
+                        <li><strong>Strenuous:</strong> Requires good fitness</li>
+                        <li><strong>Full day needed:</strong> Doesn't fit 3-day schedule</li>
+                    </ul>
+                </div>
+
+                <div style="margin: 1rem 0;">
+                    <h4 style="color: var(--secondary); margin-bottom: 0.5rem;">📊 Details</h4>
+                    <ul style="list-style: none; padding: 0;">
+                        <li>🏔️ <strong>Altitude:</strong> 4,406 ft (1,343m)</li>
+                        <li>🚶 <strong>Trek:</strong> 14 km round trip</li>
+                        <li>⏱️ <strong>Time:</strong> 6-8 hours total</li>
+                        <li>💪 <strong>Difficulty:</strong> Strenuous</li>
+                        <li>💰 <strong>Cost:</strong> ₹2500-3500 (transport)</li>
+                        <li>🎫 <strong>Entry:</strong> Free</li>
+                    </ul>
+                </div>
+
+                <div class="warning-box" style="margin-top: 1rem;">
+                    <strong>⚠️ Best for:</strong> Those with own vehicle, experienced trekkers, 4-day trip, or as
+                    separate weekend trek
+                </div>
+            </div>
+        </div>
+
+        <div class="info-box">
+            <h3>💡 Our Recommendation</h3>
+            <p><strong>For this 3-day public transport itinerary: Choose Kundadri Hills</strong></p>
+            <p>Kundadri perfectly fits the schedule, is accessible by public transport, and offers excellent views with
+                moderate effort. Save Kodachadri for a dedicated 4-day trip or when you have your own vehicle.</p>
+        </div>
+
+        <h3 style="color: var(--primary); margin: 3rem 0 1.5rem;">🔄 Alternative 4-Day Itinerary (With Kodachadri)</h3>
+
+        <div class="day-card">
+            <div class="day-header" onclick="toggleDay('alt-day')">
+                <h2 class="day-title">
+                    <span>📅 Extended Itinerary</span>
+                    <span class="badge badge-accent">4 Days - With Kodachadri</span>
+                </h2>
+                <span class="toggle-icon" id="alt-day-toggle">▼</span>
+            </div>
+            <div class="day-content" id="alt-day-content">
+                <div class="warning-box">
+                    <strong>⚠️ Requirements:</strong> Private vehicle or willingness to hire taxi for full day
+                    (₹3000-4000)
+                </div>
+
+                <div style="margin-top: 2rem;">
+                    <h4 style="color: var(--primary);">Day 1 - Saturday</h4>
+                    <p>Same as original: Talguppa → Jog Falls → Agumbe</p>
+
+                    <h4 style="color: var(--primary); margin-top: 1.5rem;">Day 2 - Sunday</h4>
+                    <p><strong>Full Day Kodachadri Trek</strong></p>
+                    <ul>
+                        <li>03:00 AM: Start from Agumbe (pre-arranged taxi)</li>
+                        <li>05:00 AM: Reach Kodachadri base, start trek</li>
+                        <li>07:30 AM: Summit for sunrise</li>
+                        <li>12:00 PM: Return to base</li>
+                        <li>02:00 PM: Return to Agumbe</li>
+                        <li>Evening: Rest in Agumbe</li>
+                        <li>Overnight: Agumbe (2nd night)</li>
+                    </ul>
+
+                    <h4 style="color: var(--primary); margin-top: 1.5rem;">Day 3 - Monday</h4>
+                    <p><strong>Kundadri Trek & Travel to Shivamoga</strong></p>
+                    <ul>
+                        <li>05:00 AM: Kundadri trek (shorter, easier after Kodachadri)</li>
+                        <li>11:00 AM: Bus to Shivamoga</li>
+                        <li>Evening: Tunga River & Gajanur Dam</li>
+                        <li>Overnight: Shivamoga</li>
+                    </ul>
+
+                    <h4 style="color: var(--primary); margin-top: 1.5rem;">Day 4 - Tuesday</h4>
+                    <p>Same as original Day 3: Sakrebailu → Train departure</p>
+                </div>
+
+                <div class="budget-total" style="margin-top: 2rem;">
+                    <h3>Additional Costs for 4-Day Trip</h3>
+                    <ul style="text-align: left; max-width: 600px; margin: 1rem auto;">
+                        <li>Extra night accommodation: ₹1000-1800</li>
+                        <li>Kodachadri transport: ₹2500-3500</li>
+                        <li>Extra day food: ₹500-800 per person</li>
+                        <li><strong>Total Additional:</strong> ₹4000-6100 per couple</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="contacts" class="section">
+        <div class="section-header">
+            <span class="section-icon">📞</span>
+            <h2 class="section-title">Emergency Contacts</h2>
+        </div>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.5rem;">
+            <div
+                style="background: var(--bg-light); padding: 1.5rem; border-radius: var(--radius); text-align: center;">
+                <div style="font-size: 2.5rem; margin-bottom: 1rem;">🚨</div>
+                <h3 style="color: var(--primary); margin-bottom: 0.5rem;">Police</h3>
+                <div style="font-size: 1.3rem; font-weight: bold; color: var(--secondary);">100</div>
+            </div>
+            <div
+                style="background: var(--bg-light); padding: 1.5rem; border-radius: var(--radius); text-align: center;">
+                <div style="font-size: 2.5rem; margin-bottom: 1rem;">🚑</div>
+                <h3 style="color: var(--primary); margin-bottom: 0.5rem;">Ambulance</h3>
+                <div style="font-size: 1.3rem; font-weight: bold; color: var(--secondary);">108</div>
+            </div>
+            <div
+                style="background: var(--bg-light); padding: 1.5rem; border-radius: var(--radius); text-align: center;">
+                <div style="font-size: 2.5rem; margin-bottom: 1rem;">🚂</div>
+                <h3 style="color: var(--primary); margin-bottom: 0.5rem;">Railway Enquiry</h3>
+                <div style="font-size: 1.3rem; font-weight: bold; color: var(--secondary);">139</div>
+            </div>
+            <div
+                style="background: var(--bg-light); padding: 1.5rem; border-radius: var(--radius); text-align: center;">
+                <div style="font-size: 2.5rem; margin-bottom: 1rem;">ℹ️</div>
+                <h3 style="color: var(--primary); margin-bottom: 0.5rem;">Tourist Helpline</h3>
+                <div style="font-size: 1.3rem; font-weight: bold; color: var(--secondary);">1363</div>
+            </div>
+        </div>
+        <div class="info-box" style="margin-top: 2rem;">
+            <h3>📱 Important Numbers</h3>
+            <ul>
+                <li><strong>KSRTC Enquiry:</strong> 08182-226666</li>
+                <li><strong>Shivamoga Railway Station:</strong> 08182-221234</li>
+                <li><strong>Karnataka Tourism:</strong> 1800-425-4255</li>
+                <li><strong>Women Helpline:</strong> 1091</li>
+            </ul>
+        </div>
+    </section>
+
+    <div class="share-section">
+        <h2 style="color: var(--primary); margin-bottom: 1rem;">📤 Share This Itinerary</h2>
+        <p style="margin-bottom: 1rem;">Share this travel plan with your travel partner!</p>
+        <div class="share-buttons">
+            <a href="whatsapp://send?text=Check out this Shivamoga 3-day itinerary: " class="share-btn share-whatsapp"
+                onclick="shareWhatsApp()">
+                📱 WhatsApp
+            </a>
+            <a href="mailto:?subject=Shivamoga Travel Itinerary&body=Check out this detailed 3-day itinerary for Shivamoga"
+                class="share-btn share-email">
+                ✉️ Email
+            </a>
+            <button onclick="window.print()" class="share-btn share-print">
+                🖨️ Print
+            </button>
+            <button onclick="copyLink()" class="share-btn share-copy">
+                🔗 Copy Link
+            </button>
+        </div>
+    </div>
+    </div>
+
+    <footer class="footer">
+        <p>🌄 Shivamoga 3-Day Adventure Itinerary</p>
+        <p style="margin-top: 0.5rem; opacity: 0.9;">Plan your perfect trip to Karnataka's Western Ghats</p>
+        <p style="margin-top: 1rem; font-size: 0.9rem;">Last Updated: June 2026 | Verify timings before travel</p>
+    </footer>
+
+    <script>
+        // Toggle mobile menu
+        function toggleMenu() {
+            const menu = document.getElementById('navMenu');
+            menu.classList.toggle('active');
+        }
+
+        // Toggle day content
+        function toggleDay(dayId) {
+            const content = document.getElementById(dayId + '-content');
+            const toggle = document.getElementById(dayId + '-toggle');
+            content.classList.toggle('active');
+            toggle.classList.toggle('active');
+        }
+
+        // Toggle checklist items
+        function toggleCheck(item) {
+            const checkbox = item.querySelector('input[type="checkbox"]');
+            checkbox.checked = !checkbox.checked;
+            item.classList.toggle('checked');
+
+            // Save to localStorage
+            saveChecklistState();
+        }
+
+        // Save checklist state
+        function saveChecklistState() {
+            const checkboxes = document.querySelectorAll('.checklist-item input[type="checkbox"]');
+            const states = Array.from(checkboxes).map(cb => cb.checked);
+            localStorage.setItem('shivamogaChecklist', JSON.stringify(states));
+        }
+
+        // Load checklist state
+        function loadChecklistState() {
+            const saved = localStorage.getItem('shivamogaChecklist');
+            if (saved) {
+                const states = JSON.parse(saved);
+                const checkboxes = document.querySelectorAll('.checklist-item input[type="checkbox"]');
+                checkboxes.forEach((cb, index) => {
+                    if (states[index]) {
+                        cb.checked = true;
+                        cb.closest('.checklist-item').classList.add('checked');
+                    }
+                });
+            }
+        }
+
+        // Share via WhatsApp
+        function shareWhatsApp() {
+            const url = window.location.href;
+            const text = 'Check out this detailed 3-day Shivamoga itinerary: ' + url;
+            window.open('https://wa.me/?text=' + encodeURIComponent(text), '_blank');
+        }
+
+        // Copy link
+        function copyLink() {
+            const url = window.location.href;
+            navigator.clipboard.writeText(url).then(() => {
+                alert('Link copied to clipboard!');
+            }).catch(() => {
+                // Fallback for older browsers
+                const input = document.createElement('input');
+                input.value = url;
+                document.body.appendChild(input);
+                input.select();
+                document.execCommand('copy');
+                document.body.removeChild(input);
+                alert('Link copied to clipboard!');
+            });
+        }
+
+        // Smooth scroll for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                    // Close mobile menu if open
+                    document.getElementById('navMenu').classList.remove('active');
+                }
+            });
+        });
+
+        // Load checklist state on page load
+        window.addEventListener('DOMContentLoaded', loadChecklistState);
+
+        // Add animation on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        // Observe all sections
+        document.querySelectorAll('.section, .day-card, .location-card').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(20px)';
+            el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+            observer.observe(el);
+        });
+
+        // Add active state to navigation on scroll
+        window.addEventListener('scroll', () => {
+            const sections = document.querySelectorAll('.section');
+            const navLinks = document.querySelectorAll('.nav-menu a');
+
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.clientHeight;
+                if (window.pageYOffset >= sectionTop - 100) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.style.background = '';
+                if (link.getAttribute('href') === '#' + current) {
+                    link.style.background = 'rgba(255,255,255,0.2)';
+                }
+            });
+        });
+    </script>
+</body>
+
+</html>
